@@ -104,7 +104,7 @@ I founded KALLIPOLIS as a first practical step toward making education easier to
 
 ## Connect
 
-[GitHub]({{githubUrl}}) · [KALLIPOLIS]({{kallipolisUrl}})
+[GitHub]({{githubUrl}}) · [KALLIPOLIS]({{kallipolisUrl}}) · [Instagram]({{instagramUrl}})
 
 {{signature}}
 

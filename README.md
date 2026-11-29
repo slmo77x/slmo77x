@@ -1,5 +1,7 @@
 <!-- Generated from templates/profile.md and config/profile.json. See docs/MAINTENANCE.md. -->
 <picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="assets/banners/hero-mobile-dark.svg">
+  <source media="(max-width: 540px) and (prefers-color-scheme: light)" srcset="assets/banners/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/hero-light.svg">
   <img src="assets/banners/hero-light.svg" alt="Suleiman Alothman, Project 77X, current build V.772. Machine learning and deep learning, intelligent game development, founder of KALLIPOLIS. I am both the engineer and the project." width="720">
@@ -152,7 +154,7 @@ Engineering myself to engineer a better future.
 
 ## Connect
 
-[GitHub](https://github.com/slmo77x) · [KALLIPOLIS](https://kallipolis.klps.workers.dev/)
+[GitHub](https://github.com/slmo77x) · [KALLIPOLIS](https://kallipolis.klps.workers.dev/) · [Instagram](https://www.instagram.com/slmo77x/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/signatures/signed-build-dark.svg">

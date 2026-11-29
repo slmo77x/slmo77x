@@ -89,6 +89,27 @@ export function hero(profile, p, mode = 'planes') {
   ].join('\n'));
 }
 
+export function mobileHero(profile, p) {
+  const name = profile.name.toUpperCase().split(' ');
+  const current = 'CURRENT BUILD: ' + profile.currentVersion;
+  return svg(420, 361, `${profile.name} · Project ${profile.identity}`, `${current}. Machine learning and deep learning. Intelligent game development. Founder of KALLIPOLIS. ${profile.motto}`, [
+    rect(.5, .5, 419, 360, p.base, p.rule, 15),
+    mark(16, 11, .54, p.ink, p.accent),
+    label(92, 36, 'HUMAN DEVELOPMENT ARCHITECTURE', p.muted, 14.5, { mono: true, tracking: .65 }),
+    line('M21 54H399', p.rule),
+    `<g transform="translate(61 41) scale(.49)">${architecture(p, 'planes')}</g>`,
+    label(19, 113, name[0], p.ink, 50, { weight: 760, tracking: -1.3 }),
+    label(19, 161, name.slice(1).join(' '), p.ink, 50, { weight: 760, tracking: -1.3 }),
+    label(21, 208, 'PROJECT ' + profile.identity, p.accent, 27, { weight: 730 }),
+    label(204, 206, current, p.muted, 17, { mono: true }),
+    label(21, 245, 'MACHINE LEARNING & DEEP LEARNING', p.body, 20, { weight: 650 }),
+    label(21, 273, 'INTELLIGENT GAME DEVELOPMENT', p.body, 20, { weight: 650 }),
+    label(21, 301, 'FOUNDER OF KALLIPOLIS', p.body, 20, { weight: 650 }),
+    line('M21 316H399', p.rule),
+    label(21, 343, profile.motto, p.ink, 19.5, { weight: 560 }),
+  ].join('\n'));
+}
+
 export function logos(profile) {
   const name = 'Project ' + profile.identity;
   const symbol = svg(126, 66, '77X compact symbol', 'Two angular sevens meet the crossed diagonals of an X.', mark(0, 0, 1, '#151F29'));

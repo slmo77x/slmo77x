@@ -5,7 +5,7 @@ Use Node.js 20 or newer. The generators use built-in modules and require no pack
 ## Advance the current build
 
 1. Edit `currentVersion` and `currentDevelopmentIteration` together in [profile.json](../config/profile.json). For V.773, set the iteration to `3`.
-2. Run `node scripts/build.mjs` to update the README, VERSION, both hero variants, the timeline, and the signature.
+2. Run `node scripts/build.mjs` to update the README, VERSION, desktop and mobile heroes, the timeline, and the signature.
 3. Run `node scripts/build.mjs --check` and `git diff --check`. Review the changed files and add a factual entry to [CHANGELOG.md](../CHANGELOG.md) when it helps explain the portfolio change.
 4. Commit and push to `main`. Update the public GitHub bio separately if it still shows the previous version.
 

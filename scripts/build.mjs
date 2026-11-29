@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { activity, hero, logos, projectCard, science, signature, themes, timeline, xml } from './visuals.mjs';
+import { activity, hero, logos, mobileHero, projectCard, science, signature, themes, timeline, xml } from './visuals.mjs';
 import { logoPngs } from './logo-png.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -37,17 +37,25 @@ function output(path, content) {
 }
 
 const pictures = {};
-function picture(path, alt) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="${path}-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="${path}-light.svg">
-  <img src="${path}-light.svg" alt="${xml(alt)}" width="720">
-</picture>`;
+function picture(path, alt, mobilePath) {
+  const sources = [];
+  if (mobilePath) {
+    for (const mode of Object.keys(themes)) {
+      sources.push(`  <source media="(max-width: 540px) and (prefers-color-scheme: ${mode})" srcset="${mobilePath}-${mode}.svg">`);
+    }
+  }
+  for (const mode of Object.keys(themes)) {
+    sources.push(`  <source media="(prefers-color-scheme: ${mode})" srcset="${path}-${mode}.svg">`);
+  }
+  return ['<picture>', ...sources, `  <img src="${path}-light.svg" alt="${xml(alt)}" width="720">`, '</picture>'].join('\n');
 }
 
-function pair(key, path, alt, render) {
-  pictures[key] = picture(path, alt);
-  for (const [mode, palette] of Object.entries(themes)) output(`${path}-${mode}.svg`, render(palette));
+function pair(key, path, alt, render, mobile) {
+  if (key) pictures[key] = picture(path, alt, mobile?.path);
+  for (const [mode, palette] of Object.entries(themes)) {
+    output(`${path}-${mode}.svg`, render(palette));
+    if (mobile) output(`${mobile.path}-${mode}.svg`, mobile.render(palette));
+  }
 }
 
 const publicActivity = picture('assets/statistics/public-projects', 'GitHub public project snapshot. The same data appears below.');
@@ -59,10 +67,13 @@ const activityText = [
   pushed.length ? `Most recent public pushes (UTC) · ${pushed.join(' · ')}` : '',
 ].filter(Boolean).join('\n\n');
 
-pair('activityImg', 'assets/statistics/public-projects', '', (p) => activity(snapshot, p));
+pair(null, 'assets/statistics/public-projects', '', (p) => activity(snapshot, p));
 if (!activityOnly) {
   const version = profile.currentVersion;
-  pair('hero', 'assets/banners/hero', `Suleiman Alothman, Project ${profile.identity}, current build ${version}. Machine learning and deep learning, intelligent game development, founder of KALLIPOLIS. ${profile.motto}`, (p) => hero(profile, p));
+  pair('hero', 'assets/banners/hero', `Suleiman Alothman, Project ${profile.identity}, current build ${version}. Machine learning and deep learning, intelligent game development, founder of KALLIPOLIS. ${profile.motto}`, (p) => hero(profile, p), {
+    path: 'assets/banners/hero-mobile',
+    render: (p) => mobileHero(profile, p),
+  });
   pair('timeline', 'assets/versioning/timeline', `Build history from V.770 to V.777. Current build ${version}.`, (p) => timeline(profile, p));
   pair('signature', 'assets/signatures/signed-build', `Project ${profile.identity}, current build ${version}. ${profile.motto}`, (p) => signature(profile, p));
   pair('scientific', 'assets/scientific/focus', 'Mathematics supports machine learning, which includes deep learning. Models can support intelligent systems and applications.', (p) => science(p).focus);
@@ -75,11 +86,11 @@ if (!activityOnly) {
     const alt = `${project.name}. ${project.category}. ${project.status}. ${project.subtitle}`;
     const officialIcon = project.slug === 'kallipolis' ? kallipolisIcon : undefined;
     pair(project.slug, `${path}/card`, alt, (p) => projectCard(project, p, false, officialIcon));
-    pair(project.slug + 'Cover', `${path}/cover`, alt, (p) => projectCard(project, p, true, officialIcon));
+    pair(null, `${path}/cover`, alt, (p) => projectCard(project, p, true, officialIcon));
   }
   const supplemental = ['network', 'reinforcement-loop', 'ml-pipeline', 'recommendation', 'iteration'];
   for (const name of supplemental) {
-    pair(name, `assets/scientific/${name}`, '', (p) => science(p)[name]);
+    pair(null, `assets/scientific/${name}`, '', (p) => science(p)[name]);
   }
   for (const [name, content] of Object.entries({ ...logos(profile), ...logoPngs() })) {
     output('assets/logos/' + name, content);
@@ -92,7 +103,7 @@ if (!activityOnly) {
     }
     const markup = (path, title, width = 720) => `<figure><img src="${path}" width="${width}" alt="${title}"><figcaption>${title}</figcaption></figure>`;
     const concepts = ['planes', 'orbit', 'matrix'].map((mode) => markup(`./${mode}-dark.svg`, mode)).join('');
-    const mobile = Object.keys(themes).map((mode) => markup(`./planes-${mode}.svg`, `360 px · ${mode}`, 360)).join('');
+    const mobile = Object.keys(themes).map((mode) => markup(`../assets/banners/hero-mobile-${mode}.svg`, `294 px · ${mode}`, 294)).join('');
     output('preview/index.html', `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project 77X art review</title><style>body{margin:24px;font:16px system-ui;color:#151f29;background:#eef2f5}figure{margin:0 0 24px}img{max-width:100%;height:auto;display:block}figcaption{padding-top:7px}.row{display:flex;flex-wrap:wrap;gap:24px}</style><h1>Hero concepts</h1>${concepts}<h2>Mobile comparison</h2><div class="row">${mobile}</div></html>\n`);
   }
 }
@@ -117,6 +128,7 @@ if (activityOnly) {
     githubUrl: profile.links.github,
     kallipolisUrl: profile.links.kallipolis,
     firestormUrl: profile.links.firestorm,
+    instagramUrl: profile.links.instagram,
   };
   const template = read('templates/profile.md').replaceAll('\r\n', '\n');
   const markdown = template.replace(/\{\{([a-zA-Z-]+)\}\}/g, (_, name) => {
