@@ -9,6 +9,11 @@
 | Preserved assets | Thirty files matched the previous revision by Git object hash, including the logo exports, project art, activity graphics and data, version file, and workflow. Both color palettes, layered hero geometry, timeline layout, and theme-selection markup remain in use. |
 | Rendered content | Parsed 48 SVGs as XML and resolved 70 local Markdown and image references. Reviewed the desktop and 294 px mobile covers in both themes and inspected the scientific map and signature in Brave. |
 | Bio length | The generated bio is 129 characters. GitHub documents a 160-character maximum. [GitHub profile documentation](https://docs.github.com/en/account-and-profile/tutorials/personalize-your-profile) |
+| Live public layout | The signed-out profile rendered 13 headings and all nine images in dark mode at 1366 × 960 and 390 × 960, with no horizontal page overflow. The desktop and phone covers rendered at 720 × 360 and 294 × 252 respectively. A separate Brave check visually confirmed the desktop light cover and the dedicated light cover at a 400 px viewport. |
+| Public fields | GitHub's public API returned the exact requested bio, existing name, username, avatar, company and website, and the revised description of the profile repository. The public profile continued to display PRO. |
+| Links | The new essay and manifesto pages, KALLIPOLIS, Firestorm Skies, Instagram, and the LiteRT reference returned HTTP 200. The previous textbook source had a certificate error. The official distributor's listing for the MIT Press edition returned HTTP 200. |
+| Activity workflow | The existing workflow ran successfully against the refinement commit. The public activity snapshot and graphics were unchanged by the run. [GitHub Actions run](https://github.com/slmo77x/slmo77x/actions/runs/46281091016) |
+| Publication review | Git's whitespace check passed. Scanned the staged content for credential patterns, private paths, and private contact information. |
 | Recovery | [Previous public revision](https://github.com/slmo77x/slmo77x/commit/9f346224e830b92103ee81b3cac878bfb20f3bff) |
 
 ## Original profile publication
