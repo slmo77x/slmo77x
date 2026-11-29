@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="142" viewBox="0 0 720 142" role="img" aria-labelledby="title desc">
+<title id="title">MAZE CIPHER</title>
+<desc id="desc">Independent game development. In development. Explore movement and interaction.</desc>
+<rect x="0.5" y="0.5" width="719" height="141" rx="16" fill="#0D1117" stroke="#2C3D4B"/>
+<rect x="14" y="15" width="4" height="112" rx="2" fill="#8BAABF" stroke="none"/>
+<text x="35" y="36" fill="#8BAABF" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="500" text-anchor="start" letter-spacing="0.65">INDEPENDENT GAME DEVELOPMENT</text>
+<text x="35" y="80" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="44" font-weight="750" text-anchor="start" letter-spacing="-0.5">MAZE CIPHER</text>
+<text x="36" y="112" fill="#C9D1D9" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" text-anchor="start" letter-spacing="0">Explore movement and interaction.</text>
+<text x="692" y="117" fill="#A0AFBE" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0">IN DEVELOPMENT</text>
+<g transform="translate(546 21)"><path d="M8 8h129v60H8V8Zm20 0v43h27V29h24v23h46V19h-25v16M8 55h13m34 13V54m44 14V54m-71-41h29v9h31V8m28 60v-9" fill="none" stroke="#8BAABF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

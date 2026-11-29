@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="208" viewBox="0 0 720 208" role="img" aria-labelledby="title desc">
+<title id="title">Development iteration</title>
+<desc id="desc">Define a goal, learn, implement a small change, evaluate evidence, and refine the next iteration.</desc>
+<rect x="0.5" y="0.5" width="719" height="207" rx="16" fill="#FCFDFE" stroke="#CAD7E1"/>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0l8 4-8 4Z" fill="#365E78"/></marker></defs>
+<text x="22" y="38" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="25" font-weight="710" text-anchor="start" letter-spacing="0">Development iteration</text>
+<path d="M22 50h676" fill="none" stroke="#CAD7E1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="24" y="75" width="123" height="55" rx="9" fill="#F5F7FA" stroke="#CAD7E1"/><text x="85.5" y="109.5" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="20" font-weight="630" text-anchor="middle" letter-spacing="0">Plan</text><path d="M148 103h11" fill="none" stroke="#365E78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="161" y="75" width="123" height="55" rx="9" fill="#F5F7FA" stroke="#CAD7E1"/><text x="222.5" y="109.5" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="20" font-weight="630" text-anchor="middle" letter-spacing="0">Learn</text><path d="M285 103h11" fill="none" stroke="#365E78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="298" y="75" width="123" height="55" rx="9" fill="#F5F7FA" stroke="#CAD7E1"/><text x="359.5" y="109.5" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="20" font-weight="630" text-anchor="middle" letter-spacing="0">Implement</text><path d="M422 103h11" fill="none" stroke="#365E78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="435" y="75" width="123" height="55" rx="9" fill="#E7EEF4" stroke="#365E78"/><text x="496.5" y="109.5" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="20" font-weight="630" text-anchor="middle" letter-spacing="0">Evaluate</text><path d="M559 103h11" fill="none" stroke="#365E78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="572" y="75" width="123" height="55" rx="9" fill="#F5F7FA" stroke="#CAD7E1"/><text x="633.5" y="109.5" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="20" font-weight="630" text-anchor="middle" letter-spacing="0">Refactor</text>
+<path d="M635 132v25H85v-26" fill="none" stroke="#365E78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<text x="360" y="185" fill="#4B6477" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0">Carry evidence forward into the next iteration.</text>
+</svg>

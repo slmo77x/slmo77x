@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="116" viewBox="0 0 450 116" role="img" aria-labelledby="title desc">
+<title id="title">Project 77X</title>
+<desc id="desc">The geometric 77X symbol and the Human Development Architecture wordmark.</desc>
+<g transform="translate(4 17) scale(1.23)"><polygon points="6,16 38,16 19,50 7,50 22,25 6,25" fill="#151F29"/><polygon points="43,16 75,16 56,50 44,50 59,25 43,25" fill="#151F29"/><polygon points="80,16 92,16 100,27 108,16 120,16 106,33 120,50 108,50 100,39 91,50 79,50 94,33" fill="#365E78"/></g>
+<path d="M167 21v72" fill="none" stroke="#6E8597" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="185" y="57" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="39" font-weight="740" text-anchor="start" letter-spacing="0">PROJECT 77X</text>
+<text x="187" y="81" fill="#365E78" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="500" text-anchor="start" letter-spacing="0.4">HUMAN DEVELOPMENT ARCHITECTURE</text>
+</svg>

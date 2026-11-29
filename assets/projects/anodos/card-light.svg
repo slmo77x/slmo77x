@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="142" viewBox="0 0 720 142" role="img" aria-labelledby="title desc">
+<title id="title">ANODOS</title>
+<desc id="desc">Intelligent mobile systems. Project direction. Practice with a clearer next step.</desc>
+<rect x="0.5" y="0.5" width="719" height="141" rx="16" fill="#FCFDFE" stroke="#CAD7E1"/>
+<rect x="14" y="15" width="4" height="112" rx="2" fill="#365E78" stroke="none"/>
+<text x="35" y="36" fill="#365E78" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="500" text-anchor="start" letter-spacing="0.65">INTELLIGENT MOBILE SYSTEMS</text>
+<text x="35" y="80" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="44" font-weight="750" text-anchor="start" letter-spacing="-0.5">ANODOS</text>
+<text x="36" y="112" fill="#273A49" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" text-anchor="start" letter-spacing="0">Practice with a clearer next step.</text>
+<text x="692" y="117" fill="#4B6477" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0">PROJECT DIRECTION</text>
+<g transform="translate(546 21)"><path d="M11 64h128M12 64V12m9 39 24-17 24 7 26-23 31-9m-10 0h10v10M22 53V64m23-29v29m24-23v23m26-45v45m31-55v55" fill="none" stroke="#365E78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

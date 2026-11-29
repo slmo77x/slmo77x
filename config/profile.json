@@ -1,0 +1,49 @@
+{
+  "name": "Suleiman Alothman",
+  "username": "slmo77x",
+  "identity": "77X",
+  "currentVersion": "V.772",
+  "developmentStatus": "Active",
+  "foundationVersion": "V.770",
+  "currentDevelopmentIteration": 2,
+  "plannedDevelopmentIterations": 7,
+  "motto": "I am both the engineer and the project.",
+  "secondaryMotto": "Rebuild. Evolve. Transcend.",
+  "vision": "Engineering myself to engineer a better future.",
+  "links": {
+    "github": "https://github.com/slmo77x",
+    "kallipolis": "https://kallipolis.klps.workers.dev/",
+    "firestorm": "https://github.com/slmo77x/Firestorm-Skies-Game-"
+  },
+  "projects": [
+    {
+      "slug": "kallipolis",
+      "name": "KALLIPOLIS",
+      "category": "Technology & education",
+      "status": "Public initiative",
+      "subtitle": "Make room for more learners.",
+      "link": "kallipolis"
+    },
+    {
+      "slug": "anodos",
+      "name": "ANODOS",
+      "category": "Intelligent mobile systems",
+      "status": "Project direction",
+      "subtitle": "Practice with a clearer next step."
+    },
+    {
+      "slug": "arete",
+      "name": "ARETE",
+      "category": "Productivity & human development",
+      "status": "Project direction",
+      "subtitle": "Give focused work a place."
+    },
+    {
+      "slug": "maze-cipher",
+      "name": "MAZE CIPHER",
+      "category": "Independent game development",
+      "status": "In development",
+      "subtitle": "Explore movement and interaction."
+    }
+  ]
+}

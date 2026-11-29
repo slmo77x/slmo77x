@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" role="img" aria-labelledby="title desc">
+<title id="title">A feed-forward neural network</title>
+<desc id="desc">Inputs feed two fully connected hidden layers and an output layer. Each edge represents a learnable weight. Hidden units apply nonlinear activation.</desc>
+<rect x="0.5" y="0.5" width="719" height="267" rx="16" fill="#0D1117" stroke="#2C3D4B"/>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0l8 4-8 4Z" fill="#8BAABF"/></marker></defs>
+<text x="22" y="38" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="25" font-weight="710" text-anchor="start" letter-spacing="0">A feed-forward neural network</text>
+<path d="M22 50h676" fill="none" stroke="#2C3D4B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M71 116 260 95" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 116 260 135" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 116 260 175" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 116 260 215" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 161 260 95" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 161 260 135" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 161 260 175" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 161 260 215" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 206 260 95" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 206 260 135" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 206 260 175" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M71 206 260 215" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 95 460 95" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 95 460 135" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 95 460 175" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 95 460 215" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 135 460 95" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 135 460 135" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 135 460 175" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 135 460 215" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 175 460 95" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 175 460 135" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 175 460 175" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 175 460 215" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 215 460 95" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 215 460 135" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 215 460 175" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M260 215 460 215" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M460 95 650 139" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M460 95 650 181" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M460 135 650 139" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M460 135 650 181" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M460 175 650 139" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M460 175 650 181" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M460 215 650 139" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<path d="M460 215 650 181" fill="none" stroke="#657786" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".50"/>
+<circle cx="71" cy="116" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="71" cy="161" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="71" cy="206" r="7" fill="#161B22" stroke="#8BAABF"/>
+<text x="71" y="246" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Inputs</text>
+<circle cx="260" cy="95" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="260" cy="135" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="260" cy="175" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="260" cy="215" r="7" fill="#161B22" stroke="#8BAABF"/>
+<text x="260" y="246" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Hidden layer 1</text>
+<circle cx="460" cy="95" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="460" cy="135" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="460" cy="175" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="460" cy="215" r="7" fill="#161B22" stroke="#8BAABF"/>
+<text x="460" y="246" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Hidden layer 2</text>
+<circle cx="650" cy="139" r="7" fill="#161B22" stroke="#8BAABF"/>
+<circle cx="650" cy="181" r="7" fill="#161B22" stroke="#8BAABF"/>
+<text x="650" y="246" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Outputs</text>
+</svg>

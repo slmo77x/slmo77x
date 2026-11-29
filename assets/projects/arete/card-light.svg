@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="142" viewBox="0 0 720 142" role="img" aria-labelledby="title desc">
+<title id="title">ARETE</title>
+<desc id="desc">Productivity &amp; human development. Project direction. Give focused work a place.</desc>
+<rect x="0.5" y="0.5" width="719" height="141" rx="16" fill="#FCFDFE" stroke="#CAD7E1"/>
+<rect x="14" y="15" width="4" height="112" rx="2" fill="#365E78" stroke="none"/>
+<text x="35" y="36" fill="#365E78" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="500" text-anchor="start" letter-spacing="0.65">PRODUCTIVITY &amp; HUMAN DEVELOPMENT</text>
+<text x="35" y="80" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="44" font-weight="750" text-anchor="start" letter-spacing="-0.5">ARETE</text>
+<text x="36" y="112" fill="#273A49" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" text-anchor="start" letter-spacing="0">Give focused work a place.</text>
+<text x="692" y="117" fill="#4B6477" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0">PROJECT DIRECTION</text>
+<g transform="translate(546 21)"><path d="M25 13h94v55H25Zm0 14h94M43 7v13m58-13v13M41 43h17m8 0h17m8 0h12M41 54h17m8 0h17m8 0h12" fill="none" stroke="#365E78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
