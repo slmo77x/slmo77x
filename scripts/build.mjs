@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { activity, hero, logos, mobileHero, projectCard, science, signature, themes, timeline, xml } from './visuals.mjs';
+import { activity, hero, heroAlt, horizonsAlt, logos, mobileHero, projectCard, science, signature, signatureAlt, themes, timeline, xml } from './visuals.mjs';
 import { logoPngs } from './logo-png.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -18,7 +18,14 @@ if (profile.foundationVersion !== 'V.770' || profile.plannedDevelopmentIteration
     !Number.isInteger(profile.currentDevelopmentIteration) || profile.currentDevelopmentIteration < 0 ||
     profile.currentDevelopmentIteration > profile.plannedDevelopmentIterations ||
     profile.currentVersion !== expectedVersion || profile.developmentStatus !== 'Active') {
-  throw new Error('The version, active status, and iteration must describe the same 77X build.');
+  throw new Error('The version, active status, and development stage must agree.');
+}
+
+const bio = `${profile.bioPrefix} · ${profile.currentVersion}`;
+if ([...bio].length > 160) throw new Error('The GitHub bio exceeds 160 characters.');
+if (args.includes('--bio')) {
+  console.log(bio);
+  process.exit(0);
 }
 
 const mismatches = [];
@@ -70,15 +77,13 @@ const activityText = [
 pair(null, 'assets/statistics/public-projects', '', (p) => activity(snapshot, p));
 if (!activityOnly) {
   const version = profile.currentVersion;
-  pair('hero', 'assets/banners/hero', `Suleiman Alothman, Project ${profile.identity}, current build ${version}. Machine learning and deep learning, intelligent game development, founder of KALLIPOLIS. ${profile.motto}`, (p) => hero(profile, p), {
+  pair('hero', 'assets/banners/hero', heroAlt(profile), (p) => hero(profile, p), {
     path: 'assets/banners/hero-mobile',
     render: (p) => mobileHero(profile, p),
   });
-  pair('timeline', 'assets/versioning/timeline', `Build history from V.770 to V.777. Current build ${version}.`, (p) => timeline(profile, p));
-  pair('signature', 'assets/signatures/signed-build', `Project ${profile.identity}, current build ${version}. ${profile.motto}`, (p) => signature(profile, p));
-  pair('scientific', 'assets/scientific/focus', 'Mathematics supports machine learning, which includes deep learning. Models can support intelligent systems and applications.', (p) => science(p).focus);
-  pair('game', 'assets/scientific/game', 'Player and agent act on the game environment. Agent experience drives learning. Player feedback can separately inform adaptation.', (p) => science(p).game);
-  pair('mobile', 'assets/scientific/mobile', 'User interaction leads to local data and model-based inference for a personalized experience.', (p) => science(p).mobile);
+  pair('timeline', 'assets/versioning/timeline', `Version history from V.770 to V.777. Current version ${version}.`, (p) => timeline(profile, p));
+  pair('signature', 'assets/signatures/signed-build', signatureAlt(profile), (p) => signature(profile, p));
+  pair('scientific', 'assets/scientific/focus', horizonsAlt, (p) => science(p).focus);
 
   const kallipolisIcon = readFileSync(join(root, 'assets/projects/kallipolis/official-icon.webp')).toString('base64');
   for (const project of profile.projects) {
@@ -88,7 +93,7 @@ if (!activityOnly) {
     pair(project.slug, `${path}/card`, alt, (p) => projectCard(project, p, false, officialIcon));
     pair(null, `${path}/cover`, alt, (p) => projectCard(project, p, true, officialIcon));
   }
-  const supplemental = ['network', 'reinforcement-loop', 'ml-pipeline', 'recommendation', 'iteration'];
+  const supplemental = ['game', 'mobile', 'network', 'reinforcement-loop', 'ml-pipeline', 'recommendation', 'iteration'];
   for (const name of supplemental) {
     pair(null, `assets/scientific/${name}`, '', (p) => science(p)[name]);
   }
@@ -121,9 +126,6 @@ if (activityOnly) {
   const values = {
     ...pictures,
     version: profile.currentVersion,
-    status: 'Under active development',
-    secondaryMotto: profile.secondaryMotto,
-    vision: profile.vision,
     activity: activityBlock,
     githubUrl: profile.links.github,
     kallipolisUrl: profile.links.kallipolis,

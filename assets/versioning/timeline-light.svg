@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="222" viewBox="0 0 720 222" role="img" aria-labelledby="title desc">
-<title id="title">77X build history</title>
-<desc id="desc">V.770 foundation, V.771 first iteration, V.772 current. Later versions are planned iterations.</desc>
+<title id="title">77X version history</title>
+<desc id="desc">V.770 foundation, V.771 first development stage, V.772 current. Later versions are planned stages.</desc>
 <rect x="0.5" y="0.5" width="719" height="221" rx="16" fill="#FCFDFE" stroke="#CAD7E1"/>
-<text x="24" y="39" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="25" font-weight="710" text-anchor="start" letter-spacing="0">BUILD HISTORY</text>
-<text x="696" y="38" fill="#4B6477" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0">FOUNDATION + 7 ITERATIONS</text>
+<text x="24" y="39" fill="#151F29" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="25" font-weight="710" text-anchor="start" letter-spacing="0">VERSION HISTORY</text>
+<text x="696" y="38" fill="#4B6477" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0">FOUNDATION + 7 STAGES</text>
 <rect x="24" y="56" width="162" height="70" rx="8" fill="#F5F7FA" stroke="#CAD7E1"/><text x="36" y="87" fill="#151F29" font-family="ui-monospace,Consolas,monospace" font-size="26" font-weight="530" text-anchor="start" letter-spacing="0">V.770</text><text x="36" y="111" fill="#4B6477" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="500" text-anchor="start" letter-spacing="0">FOUNDATION</text>
 <rect x="194" y="56" width="162" height="70" rx="8" fill="#F5F7FA" stroke="#CAD7E1"/><text x="206" y="87" fill="#151F29" font-family="ui-monospace,Consolas,monospace" font-size="26" font-weight="530" text-anchor="start" letter-spacing="0">V.771</text><text x="206" y="111" fill="#4B6477" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="500" text-anchor="start" letter-spacing="0">DEVELOPMENT</text>
 <rect x="364" y="56" width="162" height="70" rx="8" fill="#E7EEF4" stroke="#365E78"/><text x="376" y="87" fill="#151F29" font-family="ui-monospace,Consolas,monospace" font-size="26" font-weight="750" text-anchor="start" letter-spacing="0">V.772</text><text x="376" y="111" fill="#365E78" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="500" text-anchor="start" letter-spacing="0">CURRENT</text><circle cx="509" cy="72" r="4" fill="#365E78" stroke="none"/>

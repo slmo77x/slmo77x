@@ -3,10 +3,11 @@
 Project 77X is a personal development project by Suleiman Alothman. The permanent mark uses two angular sevens and an X. The aligned top edges suggest a repeatable starting point. The differing angles at the crossing give the mark a clear end and a recognizable silhouette at small sizes.
 
 - **Primary identity** — PROJECT 77X
-- **Visual system** — HUMAN DEVELOPMENT ARCHITECTURE
-- **Main motto** — I am both the engineer and the project.
-- **Secondary motto** — Rebuild. Evolve. Transcend.
-- **Long-term vision** — Engineering myself to engineer a better future.
+- **Visual system and permanent wordmark** — HUMAN DEVELOPMENT ARCHITECTURE
+- **Profile identity** — THE UNFINISHED MIND
+- **Hero theme** — THE CONTINUOUS EVOLUTION OF SELF
+- **Hero motto** — Beyond the boundaries of the known.
+- **Signature themes** — KNOWLEDGE · INTELLIGENCE · TRANSFORMATION
 
 | Asset | Use |
 | --- | --- |
@@ -18,6 +19,6 @@ Project 77X is a personal development project by Suleiman Alothman. The permanen
 | [Transparent PNG](assets/logos/symbol-1512.png) | 1512 × 792 raster export of the compact mark. |
 | [Square vector](assets/logos/profile-icon.svg) and [1024 px PNG](assets/logos/profile-icon-1024.png) | Centered icon for social or app placements. |
 
-Give the mark clear space equal to the height of the short upper bar. Use the standalone mark below 200 px and the lockup at larger sizes. Keep the background neutral. Use the build identifier in the hero, timeline, and signature while keeping it outside the logo.
+Give the mark clear space equal to the height of the short upper bar. Use the standalone mark below 200 px and the lockup at larger sizes. Keep the background neutral. Place the current version in the hero, timeline, and signature. Keep the permanent logo independent of any stage.
 
 [Design system](docs/DESIGN_SYSTEM.md)

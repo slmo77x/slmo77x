@@ -3,109 +3,137 @@
 
 # Suleiman Alothman
 
-I'm an Informatics Engineering student, independent game developer, founder of KALLIPOLIS, and architect of Project 77X. I study machine learning and deep learning and want to use them to build games and mobile applications that can respond to the people using them.
+I am Suleiman Alothman. An Informatics Engineering student, an independent developer, the founder of KALLIPOLIS, and above all, a mind that refuses to stop learning.
 
-## Project 77X
+I am driven by an enduring fascination with knowledge, intelligence, complexity, and the possibilities that emerge when we question the boundaries of what we understand. Machine learning and deep learning are central to my studies. My curiosity extends to how knowledge is acquired, how understanding emerges, how systems adapt, and how reasoning develops.
 
-I started Project 77X after a difficult period, with the idea that I could rebuild my life through knowledge and discipline. I borrowed a habit from software engineering: define a foundation, learn enough to make a deliberate change, test it in practice, then revise the parts that need work.
+I build software, develop games, and explore intelligent systems because creation is one of the ways I investigate ideas and turn knowledge into something tangible. I want the knowledge I accumulate throughout my life to open possibilities for others.
 
-**{{version}} · {{status}}.** One foundation year and seven development iterations give that work a structure. I decide when to advance by reviewing what I've learned and what I can carry into the next iteration.
+**I refuse to let the limits of my present define the possibilities of my future.**
 
-{{timeline}}
+## The Pursuit of Intelligence
 
-V.770 was the foundation. V.771 was the first development iteration. {{version}} is the current build in the sequence through V.777.
+Artificial intelligence fascinates me because it confronts one of the most profound questions humanity has ever encountered.
 
-**{{secondaryMotto}}**
+**What is intelligence, and what might it become?**
 
-## Scientific focus
+I see AI as an expanding scientific frontier at the intersection of mathematics, computation, cognition, knowledge, and discovery. Its current capabilities are remarkable. I am equally fascinated by the questions that remain unanswered.
 
-Machine learning and deep learning are the center of my studies. I'm interested in how supervised and unsupervised learning differ in what they can tell us, how feature and representation choices shape a model, and how evaluation reveals where a model stops generalizing. Neural network optimization, computer vision, recommendation, and online learning give me concrete problems to explore.
+How does intelligence emerge? What separates the acquisition of information from genuine understanding? How can systems reason, generalize, adapt, and discover? Which limits are intrinsic to computation, and which reflect the methods we have today?
+
+I want to explore these questions through mathematics, experimentation, engineering, and continuous learning. The deeper significance of AI may lie in what it enables humanity to understand, discover, and accomplish.
+
+## Scientific & Intellectual Horizons
 
 {{scientific}}
 
-Mathematics supports modeling and evaluation. Deep learning is a family of methods within machine learning. Trained models can become components of intelligent systems that serve real applications.
+My current studies center on machine learning, deep learning, algorithms, and the mathematics behind model training and evaluation. These are the foundations I can work with today. The rest of the map describes questions and fields I want to explore.
 
-## Intelligent game development
+| Horizon | What I want to understand |
+| --- | --- |
+| Artificial intelligence | Knowledge representation, automated reasoning, planning and decision-making, autonomous agents, collective intelligence, neuro-symbolic AI, and artificial general intelligence as a research direction. |
+| Machine learning | Supervised, unsupervised, and self-supervised learning, representations, probabilistic models, continual adaptation, generalization, evaluation, and optimization. |
+| Deep learning | Neural architectures, transformers, generative models, vision, language, multimodal learning, learning dynamics, and efficient inference. |
+| Intelligence, cognition & scientific frontiers | Models of cognition and emergence, abstraction, computational neuroscience, artificial life, complex adaptive systems, human and artificial intelligence, the limits of computation, quantum computing and quantum ML, AI for scientific discovery, and human–AI collaboration. |
+| Mathematical & computational foundations | Linear algebra, probability and statistics, calculus, optimization, information theory, algorithms, data structures, and computational complexity. |
+| Responsible intelligence | Alignment, interpretability, robustness, privacy-preserving intelligence, responsible development, and long-term societal impact. |
 
-Games make behavior visible. I want to explore agents and NPCs that respond to a changing game state, and player models that can inform pacing or difficulty. Reinforcement learning offers one way to study agent behavior when the action space, observations, and reward are explicit. Player modeling can inform world adaptation on a separate feedback path.
+[Research roadmap](docs/RESEARCH_ROADMAP.md) · [Scientific diagrams](docs/SCIENTIFIC_NOTES.md)
 
-{{game}}
+## Project 77X — The Continuous Evolution of Self
 
-The player and agent both act on the environment. The environment returns observations and rewards to the agent, and a learner can use this experience to update its policy. The diagram describes a research direction.
+There are moments in life when a person must decide whether to remain a consequence of their circumstances or begin consciously shaping who they will become. Project 77X began with such a decision.
 
-## Mobile intelligence
+I chose to undertake a long-term reconstruction of myself — intellectually, psychologically, personally, and scientifically. I want to understand my own mind, question inherited limitations, strengthen my character, and learn to make decisions I can take responsibility for. Meaningful transformation requires intention, discipline, and time.
 
-I want to explore how much personalization a phone can deliver with local data and efficient inference. Privacy, latency, battery cost, and the user's ability to manage their data should shape the architecture from the start.
+I borrowed the concept of versioning from software engineering as a way to organize this journey. The metaphor gives structure to the process. The transformation itself is deeply human.
 
-{{mobile}}
+**One foundational year. Seven years of deliberate development.**
 
-This concept keeps the interaction, permitted local features, and inference on the device. A model can be trained offline and deployed to the phone. Local model updates are a separate design choice.
+{{timeline}}
 
-## Selected projects
+V.770 marks the foundation. V.771 marks the first development stage. **{{version}} is the present chapter.** 77X is the permanent identity of the journey.
+
+> My versions do not measure the passage of time. They mark the transformation of the person living through it.
+
+## The Unfinished Mind
+
+Every concept I learn reveals another concept I have yet to understand. The deeper I go into science, the more aware I become of the magnitude of what remains unknown. To live within a universe that contains more mysteries than any individual could ever comprehend is, to me, a reason to remain curious for a lifetime.
+
+I want to learn across disciplines, connect ideas that appear unrelated, and understand the principles hidden beneath the complexity of things. I want my mind to become capable of discovering better questions.
+
+**Every answer I discover reveals a greater territory of the unknown.**
+
+## From Knowledge to Creation
+
+Building is a way of confronting ideas with reality — discovering where theory succeeds, where it fails, and where something new might emerge.
+
+Game development is one of my deepest creative interests. Games bring mathematics, art, engineering, behavior, intelligence, and imagination into a single interactive world. I also build mobile applications and software systems to put ideas into practice. Adaptive game agents and on-device learning are two examples of questions I can explore this way.
+
+**My projects are manifestations of my curiosity, not boundaries around it.**
+
+## Selected Projects
 
 {{kallipolis}}
 
-**KALLIPOLIS** is a public technology and education initiative for students and self-directed learners. Its aim is to make knowledge, learning resources, and digital tools easier to reach. The website is the public entry point. [Visit KALLIPOLIS]({{kallipolisUrl}}).
+**KALLIPOLIS** is a public education and technology initiative for students and self-directed learners. I use it to make educational resources and digital tools easier to reach. [Visit KALLIPOLIS]({{kallipolisUrl}}).
 
 {{anodos}}
 
-**ANODOS** is a mobile project for competitive programmers who want to understand where their practice should go next. Its design direction includes Codeforces integration, performance analysis, local-first storage, on-device machine learning, and adaptive training recommendations. These are planned directions. The project has no confirmed public release link in this portfolio.
+**ANODOS** is a mobile project for competitive programmers. Its design direction includes Codeforces integration, performance analysis, local-first storage, on-device learning, and adaptive practice recommendations.
 
 {{arete}}
 
-**ARETE** is a productivity project built around focus and time management. Its design brings planning and focused sessions together to support consistent work. Public release details are still unconfirmed.
+**ARETE** is a productivity project built around focus and time management. Its design brings planning and focused sessions together to support consistent work.
 
 {{maze-cipher}}
 
-**MAZE CIPHER** is an independent Godot game in development. I use it to explore player movement, characters, and interactive gameplay systems. The game is a practical part of my game development work. My interest in learned agents is described in the research section above.
+**MAZE CIPHER** is an independent Godot game in development. I use it to explore player movement, characters, and interactive gameplay systems.
 
-## The KALLIPOLIS vision
+## KALLIPOLIS — Knowledge Without Privilege
 
-I founded KALLIPOLIS as a first practical step toward making education easier to reach. When the cost of access decides who can learn, it also decides whose curiosity has room to grow. I want to build tools that widen that room and give students more ways to study on their own terms.
+I founded KALLIPOLIS because I believe that access to knowledge should not be determined by the circumstances into which a person was born. Talent can exist without resources. Curiosity can exist without opportunity. When a person is denied the means to develop those qualities, we all lose something they might have contributed.
 
-> Knowledge should be accessible to everyone. Excellence should be earned through understanding, curiosity, discipline, and effort — not purchased through wealth.
+Opportunity should be accessible. Understanding must be cultivated. Excellence must be earned through effort, curiosity, discipline, and genuine intellectual engagement.
+
+KALLIPOLIS is my first practical attempt to contribute to that vision. Through accessible education and digital tools, I hope to give people more room to discover and develop their potential.
+
+**The opportunity to learn should never belong to the highest bidder.**
+
+## Personal Manifesto
+
+> I do not want to inherit conclusions without understanding the questions that produced them.
 >
-> The opportunity to learn should never belong to the highest bidder.
+> Discipline is the decision to remain loyal to a future that does not yet exist.
+>
+> The value of what I learn will ultimately be measured by what it makes possible for others.
 
-## Engineering principles
+[Read the manifesto](docs/MANIFESTO.md) · [Read the longer essays](docs/PHILOSOPHY.md)
 
-1. Understand before implementing.
-2. Build with purpose.
-3. Learn continuously.
-4. Question assumptions.
-5. Measure results honestly.
-6. Protect user privacy.
-7. Never stop improving.
+## Technical Ecosystem
 
-## Technical ecosystem
-
-| Area | Current focus |
+| Area | What I work with or study |
 | --- | --- |
-| Technologies I use | Godot and GDScript in MAZE CIPHER. HTML, CSS, and JavaScript in Firestorm Skies. |
-| Currently studying | Machine learning, deep learning, algorithms, data structures, and the mathematics behind model training and evaluation. |
-| Research interests | Representation learning, computer vision, game agents, procedural generation, adaptive difficulty, and privacy-preserving personalization. |
-| Technologies I plan to explore | On-device inference runtimes and reinforcement learning tooling for game environments. |
+| Current tools | Godot and GDScript in MAZE CIPHER. HTML, CSS, and JavaScript in Firestorm Skies. |
+| Current studies | Machine learning, deep learning, algorithms, data structures, and the mathematics behind model training and evaluation. |
+| Next experiments | Reasoning and generalization, agent evaluation, and privacy-preserving inference. |
 
-## Development activity
+## Development Activity
 
 {{activity}}
 
 [Browse my public repositories]({{githubUrl}}?tab=repositories) · [Firestorm Skies, a 2D aerial combat game]({{firestormUrl}})
 
-## The road ahead
+## Beyond the Known
 
-- Deepen my understanding of machine learning and deep learning through experiments I can evaluate and document.
-- Explore intelligent game agents, build original games, and develop mobile systems that adapt on-device.
-- Expand KALLIPOLIS and contribute useful work to scientific and open-source communities.
+I cannot predict the full extent of what I will study, discover, or create throughout my life. My understanding will change. My questions will evolve. What I intend to preserve throughout that transformation is my commitment to knowledge, intellectual independence, meaningful creation, and human progress.
 
-{{vision}}
+I want to investigate the foundations, capabilities, and limitations of intelligent systems, create original work, and learn from the places where my ideas fail in practice. I want KALLIPOLIS to become a meaningful expression of my belief in accessible knowledge.
 
-[Research roadmap](docs/RESEARCH_ROADMAP.md) · [Scientific diagrams](docs/SCIENTIFIC_NOTES.md)
+**I want my life's work to expand possibilities — not merely operate within them.**
 
 ## Connect
 
 [GitHub]({{githubUrl}}) · [KALLIPOLIS]({{kallipolisUrl}}) · [Instagram]({{instagramUrl}})
 
 {{signature}}
-
-**The work has only just begun.**

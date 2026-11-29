@@ -7,9 +7,24 @@
   "foundationVersion": "V.770",
   "currentDevelopmentIteration": 2,
   "plannedDevelopmentIterations": 7,
-  "motto": "I am both the engineer and the project.",
-  "secondaryMotto": "Rebuild. Evolve. Transcend.",
-  "vision": "Engineering myself to engineer a better future.",
+  "bioPrefix": "AI & Computer Science | A lifelong pursuit of knowledge, intelligence and discovery | Founder of KALLIPOLIS | PROJECT 77X",
+  "hero": {
+    "focus": "ARTIFICIAL INTELLIGENCE",
+    "horizons": "KNOWLEDGE · INTELLIGENCE · DISCOVERY",
+    "role": "FOUNDER OF KALLIPOLIS",
+    "theme": "THE CONTINUOUS EVOLUTION OF SELF",
+    "motto": "Beyond the boundaries of the known."
+  },
+  "signature": {
+    "title": "THE UNFINISHED MIND",
+    "themes": "KNOWLEDGE · INTELLIGENCE · TRANSFORMATION",
+    "lines": [
+      "I am still learning.",
+      "I am still questioning.",
+      "I am still becoming.",
+      "The work has only just begun."
+    ]
+  },
   "links": {
     "github": "https://github.com/slmo77x",
     "instagram": "https://www.instagram.com/slmo77x/",

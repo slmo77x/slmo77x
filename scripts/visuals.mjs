@@ -65,25 +65,32 @@ function architecture(p, mode) {
   return shared + forms[mode];
 }
 
+const versionLabel = (profile) => 'CURRENT VERSION: ' + profile.currentVersion;
+
+export function heroAlt(profile) {
+  const { focus, horizons, role, theme, motto } = profile.hero;
+  return [`${profile.name} · Project ${profile.identity}`, `Current version ${profile.currentVersion}`, focus, horizons, role, theme, motto].join('. ');
+}
+
 export function hero(profile, p, mode = 'planes') {
   const name = profile.name.toUpperCase().split(' ');
-  const current = 'CURRENT BUILD: ' + profile.currentVersion;
-  return svg(720, 360, `${profile.name} · Project ${profile.identity}`, `${current}. Machine learning and deep learning. Intelligent game development. Founder of KALLIPOLIS. ${profile.motto}`, [
+  const { focus, horizons, role, theme, motto } = profile.hero;
+  return svg(720, 360, `${profile.name} · Project ${profile.identity}`, heroAlt(profile), [
     frame(360, p),
     rect(1, 1, 718, 358, p.base, p.rule, 16),
     mark(29, 14, 0.53, p.ink, p.accent),
-    label(106, 39, 'HUMAN DEVELOPMENT ARCHITECTURE', p.muted, 17, { mono: true, tracking: 1.1 }),
+    label(106, 39, theme, p.muted, 17, { mono: true, tracking: 1.1 }),
     line('M30 55H690', p.rule),
     architecture(p, mode),
     label(30, 116, name[0], p.ink, 58, { weight: 760, tracking: -1.4 }),
     label(30, 171, name.slice(1).join(' '), p.ink, 58, { weight: 760, tracking: -1.4 }),
     label(32, 211, 'PROJECT ' + profile.identity, p.accent, 31, { weight: 700, tracking: 0.7 }),
-    label(260, 209, current, p.muted, 22, { mono: true }),
-    label(33, 247, 'MACHINE LEARNING & DEEP LEARNING', p.body, 24, { weight: 650 }),
-    label(33, 273, 'INTELLIGENT GAME DEVELOPMENT', p.body, 24, { weight: 650 }),
-    label(33, 299, 'FOUNDER OF KALLIPOLIS', p.body, 24, { weight: 650 }),
+    label(260, 209, versionLabel(profile), p.muted, 18.5, { mono: true }),
+    label(33, 247, focus, p.ink, 27, { weight: 720 }),
+    label(33, 273, horizons, p.body, 21, { weight: 650 }),
+    label(33, 299, role, p.body, 21, { weight: 650 }),
     line('M30 313H690', p.rule),
-    label(32, 339, profile.motto, p.ink, 23, { weight: 560 }),
+    label(32, 339, motto, p.ink, 23, { weight: 560 }),
     line('M662 333h26', p.accent, 2),
     dot(662, 333, 3, p.accent),
   ].join('\n'));
@@ -91,22 +98,22 @@ export function hero(profile, p, mode = 'planes') {
 
 export function mobileHero(profile, p) {
   const name = profile.name.toUpperCase().split(' ');
-  const current = 'CURRENT BUILD: ' + profile.currentVersion;
-  return svg(420, 361, `${profile.name} · Project ${profile.identity}`, `${current}. Machine learning and deep learning. Intelligent game development. Founder of KALLIPOLIS. ${profile.motto}`, [
+  const { focus, horizons, role, theme, motto } = profile.hero;
+  return svg(420, 361, `${profile.name} · Project ${profile.identity}`, heroAlt(profile), [
     rect(.5, .5, 419, 360, p.base, p.rule, 15),
     mark(16, 11, .54, p.ink, p.accent),
-    label(92, 36, 'HUMAN DEVELOPMENT ARCHITECTURE', p.muted, 14.5, { mono: true, tracking: .65 }),
+    label(92, 36, theme, p.muted, 14.5, { mono: true, tracking: .65 }),
     line('M21 54H399', p.rule),
     `<g transform="translate(61 41) scale(.49)">${architecture(p, 'planes')}</g>`,
     label(19, 113, name[0], p.ink, 50, { weight: 760, tracking: -1.3 }),
     label(19, 161, name.slice(1).join(' '), p.ink, 50, { weight: 760, tracking: -1.3 }),
     label(21, 208, 'PROJECT ' + profile.identity, p.accent, 27, { weight: 730 }),
-    label(204, 206, current, p.muted, 17, { mono: true }),
-    label(21, 245, 'MACHINE LEARNING & DEEP LEARNING', p.body, 20, { weight: 650 }),
-    label(21, 273, 'INTELLIGENT GAME DEVELOPMENT', p.body, 20, { weight: 650 }),
-    label(21, 301, 'FOUNDER OF KALLIPOLIS', p.body, 20, { weight: 650 }),
+    label(205, 206, versionLabel(profile), p.muted, 16, { mono: true }),
+    label(21, 245, focus, p.ink, 24, { weight: 720 }),
+    label(21, 273, horizons, p.body, 17.5, { weight: 650 }),
+    label(21, 301, role, p.body, 19, { weight: 650 }),
     line('M21 316H399', p.rule),
-    label(21, 343, profile.motto, p.ink, 19.5, { weight: 560 }),
+    label(21, 343, motto, p.ink, 19.5, { weight: 560 }),
   ].join('\n'));
 }
 
@@ -132,10 +139,10 @@ export function logos(profile) {
 export function timeline(profile, p) {
   const versions = Array.from({ length: profile.plannedDevelopmentIterations + 1 }, (_, index) =>
     `V.${Number(profile.foundationVersion.slice(2)) + index}`);
-  return svg(720, 222, '77X build history', `${versions[0]} foundation, ${versions[1]} first iteration, ${profile.currentVersion} current. Later versions are planned iterations.`, [
+  return svg(720, 222, '77X version history', `${versions[0]} foundation, ${versions[1]} first development stage, ${profile.currentVersion} current. Later versions are planned stages.`, [
     frame(222, p),
-    label(24, 39, 'BUILD HISTORY', p.ink, 25, { weight: 710 }),
-    label(696, 38, 'FOUNDATION + 7 ITERATIONS', p.muted, 15, { mono: true, anchor: 'end' }),
+    label(24, 39, 'VERSION HISTORY', p.ink, 25, { weight: 710 }),
+    label(696, 38, 'FOUNDATION + 7 STAGES', p.muted, 15, { mono: true, anchor: 'end' }),
     ...versions.map((version, i) => {
       const x = 24 + (i % 4) * 170;
       const y = 56 + Math.floor(i / 4) * 77;
@@ -150,14 +157,22 @@ export function timeline(profile, p) {
   ].join('\n'));
 }
 
+export function signatureAlt(profile) {
+  const { title, themes, lines } = profile.signature;
+  return `Project ${profile.identity}. Current version ${profile.currentVersion}. ${title}. ${themes}. ${lines.join(' ')}`;
+}
+
 export function signature(profile, p) {
-  return svg(720, 140, 'Project 77X signature', `Current build ${profile.currentVersion}. ${profile.motto}`, [
-    frame(140, p),
-    mark(22, 32, 1.14, p.ink, p.accent),
-    line('M175 25v90', p.rule),
-    label(195, 57, 'PROJECT ' + profile.identity, p.ink, 32, { weight: 735 }),
-    label(196, 92, profile.motto, p.body, 23, { weight: 550 }),
-    label(694, 43, 'CURRENT BUILD: ' + profile.currentVersion, p.muted, 17, { mono: true, anchor: 'end' }),
+  const { title, themes, lines } = profile.signature;
+  return svg(720, 262, 'Project 77X signature', signatureAlt(profile), [
+    frame(262, p),
+    mark(22, 91, 1.14, p.ink, p.accent),
+    line('M175 25v212', p.rule),
+    label(195, 56, 'PROJECT ' + profile.identity, p.ink, 30, { weight: 735 }),
+    label(694, 46, versionLabel(profile), p.muted, 17, { mono: true, anchor: 'end' }),
+    label(195, 97, title, p.accent, 32, { weight: 735 }),
+    label(197, 126, themes, p.muted, 17, { mono: true }),
+    ...lines.map((text, index) => label(196, 159 + 26 * index, text, p.body, 22, { weight: 550 })),
   ].join('\n'));
 }
 
@@ -212,16 +227,21 @@ function pipeline(title, desc, labels, p, footer) {
   return diagram(title, desc, 181, p, [...boxes, label(23, 161, footer, p.muted, 17)]);
 }
 
+const horizonsTitle = 'Scientific & intellectual horizons';
+export const horizonsAlt = 'Six connected areas of interest: artificial intelligence, machine learning, deep learning, cognition and discovery, mathematical and computational foundations, and responsible intelligence.';
+
 export function science(p) {
-  const focus = diagram('From mathematics to applications', 'Mathematics supports machine learning. Deep learning sits within machine learning. Models can support intelligent systems and applications.', 188, p, [
-    arrow('M154 114h40', p), arrow('M387 114h23', p), arrow('M548 114h19', p),
-    box(22, 82, 132, 64, ['Mathematics'], p),
-    rect(196, 64, 191, 105, p.panel, p.accent),
-    label(291, 92, 'Machine learning', p.ink, 21, { weight: 650, anchor: 'middle' }),
-    box(207, 104, 169, 49, ['Deep learning'], p),
-    box(412, 82, 136, 64, ['Intelligent', 'systems'], p),
-    box(569, 82, 129, 64, ['Real-world', 'applications'], p),
-  ]);
+  const horizons = [
+    ['Artificial intelligence'], ['Machine learning'], ['Deep learning'],
+    ['Cognition', 'and discovery'], ['Math & computing', 'foundations'], ['Responsible', 'intelligence'],
+  ];
+  const focus = svg(720, 226, horizonsTitle, horizonsAlt, [
+    frame(226, p),
+    label(22, 38, horizonsTitle, p.ink, 25, { weight: 710 }),
+    line('M22 50h676', p.rule),
+    ...horizons.map((words, index) =>
+      box(22 + (index % 3) * 228, 64 + Math.floor(index / 3) * 76, 220, 68, words, p, index < 3)),
+  ].join('\n'));
   const game = diagram('Learning and adaptation in games', 'Player action updates the environment. Agent actions update it too. The environment supplies the agent with observations and rewards. Experience can update the agent policy. Player telemetry can separately inform game adaptation.', 276, p, [
     box(23, 80, 130, 61, ['Player'], p),
     box(277, 80, 166, 61, ['Game', 'environment'], p, true),

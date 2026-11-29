@@ -2,16 +2,16 @@
 
 Use Node.js 20 or newer. The generators use built-in modules and require no package installation.
 
-## Advance the current build
+## Advance the current version
 
 1. Edit `currentVersion` and `currentDevelopmentIteration` together in [profile.json](../config/profile.json). For V.773, set the iteration to `3`.
 2. Run `node scripts/build.mjs` to update the README, VERSION, desktop and mobile heroes, the timeline, and the signature.
 3. Run `node scripts/build.mjs --check` and `git diff --check`. Review the changed files and add a factual entry to [CHANGELOG.md](../CHANGELOG.md) when it helps explain the portfolio change.
-4. Commit and push to `main`. Update the public GitHub bio separately if it still shows the previous version.
+4. Commit and push to `main`. Run `node scripts/build.mjs --bio` for the versioned text to paste into GitHub's public profile settings. The generator checks the 160-character limit.
 
 ## Edit content and visuals
 
-- The public profile copy lives in [templates/profile.md](../templates/profile.md). The config contains identity values, public links, and project card metadata.
+- The public profile copy lives in [templates/profile.md](../templates/profile.md). The config contains the version, bio, hero and signature wording, public links, and project card metadata. The [longer essays](PHILOSOPHY.md) and [manifesto](MANIFESTO.md) contain the extended writing.
 - The vector drawing source lives in [scripts/visuals.mjs](../scripts/visuals.mjs). Logos share the same polygon geometry with the PNG exporter.
 - The generated asset directories contain the final handoff files. Generate the local comparison sheet with `node scripts/build.mjs --preview`.
 - Use descriptive alt text. Include diagram meaning in surrounding Markdown where visitors can resize, copy, or translate it.
