@@ -1,6 +1,11 @@
 {
-  "projectCount": 1,
+  "projectCount": 2,
   "repositories": [
+    {
+      "name": "ANODOS-Releases",
+      "url": "https://github.com/slmo77x/ANODOS-Releases",
+      "pushedAt": "2026-12-01"
+    },
     {
       "name": "Firestorm-Skies-Game-",
       "url": "https://github.com/slmo77x/Firestorm-Skies-Game-",

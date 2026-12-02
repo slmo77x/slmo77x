@@ -158,9 +158,9 @@ KALLIPOLIS is my first practical attempt to contribute to that vision. Through a
   <img src="assets/statistics/public-projects-light.svg" alt="GitHub public project snapshot. The same data appears below." width="720">
 </picture>
 
-**1 public project repository.** The profile repository is excluded.
+**2 public project repositories.** The profile repository is excluded.
 
-Most recent public pushes (UTC) · [Firestorm-Skies-Game-](https://github.com/slmo77x/Firestorm-Skies-Game-) · 2026-06-12
+Most recent public pushes (UTC) · [ANODOS-Releases](https://github.com/slmo77x/ANODOS-Releases) · 2026-12-01 · [Firestorm-Skies-Game-](https://github.com/slmo77x/Firestorm-Skies-Game-) · 2026-06-12
 
 <!-- public-activity:end -->
 

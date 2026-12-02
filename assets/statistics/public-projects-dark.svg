@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="119" viewBox="0 0 720 119" role="img" aria-labelledby="title desc">
 <title id="title">Public repository activity</title>
-<desc id="desc">1 public project repository. Latest push: Firestorm-Skies-Game-.</desc>
+<desc id="desc">2 public project repositories. Latest push: ANODOS-Releases.</desc>
 <rect x="0.5" y="0.5" width="719" height="118" rx="16" fill="#0D1117" stroke="#2C3D4B"/>
-<text x="25" y="45" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="37" font-weight="740" text-anchor="start" letter-spacing="0">1</text>
+<text x="25" y="45" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="37" font-weight="740" text-anchor="start" letter-spacing="0">2</text>
 <text x="25" y="83" fill="#A0AFBE" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="500" text-anchor="start" letter-spacing="0">PUBLIC PROJECT REPOS</text>
 <path d="M252 23v73" fill="none" stroke="#2C3D4B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
 <text x="275" y="46" fill="#8BAABF" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="500" text-anchor="start" letter-spacing="0">RECENT PUBLIC PROJECT</text>
-<text x="275" y="84" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="24" font-weight="665" text-anchor="start" letter-spacing="0">Firestorm-Skies-Game-</text>
+<text x="275" y="84" fill="#F0F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="24" font-weight="665" text-anchor="start" letter-spacing="0">ANODOS-Releases</text>
 </svg>
